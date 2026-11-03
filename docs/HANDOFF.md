@@ -11,6 +11,13 @@
 
 **The new repository was created with an Apache 2.0 `LICENSE`.** The project is **CC BY-NC-SA 4.0** — the README and the whole licence section say so, and Apache would permit commercial use. The first push kept the project's own licence. If the user actually meant to relicense, that is their call and the README must change with it.
 
+## Next up (user, 2026-11-02) — fix tomorrow
+
+Reported from Chrome on the bike-club problem (`pw-cycling-club`), diagnosed read-only by reading the code, **not yet reproduced**:
+1. **"The touchpad isn't working."** Likely a stuck pointer capture in `assets/js/estimate.js`. The sketch pad's `stop()` and the estimate slider's `endDrag()` both `return` before `releasePointerCapture`, so a capture can stay held and every pointer event in the tab goes to that one element. Fix: release unconditionally, and add a `lostpointercapture` listener that resets `drawing` / `anchor` / `dragEnd`. Reproduce it first.
+2. **"The greyed-out silhouette was slightly out of frame in his box."** In the screenshot there's a grey rounded shape at the left edge of the Sketch Pad box, beside the work panel's scrollbar. Check `.ck-work:empty::before` and `.ck-feedback::after`, and whatever else draws it, live.
+3. Smaller: the sketch pad's `touch-action: none` means a finger-scroll that starts on it can't scroll the page (Chromebook touchscreens).
+
 ## What changed on 2026-10-20 — the bottom bar is pinned everywhere
 
 **Found from a school Chromebook** (user: the dialogue and feedback "were not static as designed"). Two causes, both layout: (1) feedback and Mr Fraction were pinned only under 860px tall, and taller windows do not fit the cockpit (1,165px of page at 1920×960), so on a monitor they started below the window; (2) every window under 1024px got the phone layout, which a Chromebook with a scaled display (~911px across) falls into. Now the slim laptop bar, lever inside it, is pinned on every cockpit screen (the user's choice over a taller pinned bar), and landscape windows from 900px get the cockpit. The sketch pad overflowed its panel at those widths and was fixed (`min-width: 0`). **Lesson: "it works at 1366×657" was the only kind of window ever measured for "static"; check a 1080p monitor and a scaled Chromebook too.**
