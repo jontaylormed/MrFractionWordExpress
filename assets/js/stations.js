@@ -652,6 +652,27 @@
       Scratch.wire(self.root, 'ck-pad-canvas');
     }
     var padBox = this.root.querySelector('#ck-pad');
+    /* AND AGAIN WHENEVER IT MIGHT HAVE BECOME VISIBLE (user, 2026-11-03: "the
+       touchpad isn't working"). The timer below is the only other attempt, and
+       if the pad has no size at that moment — the window was narrow, so the
+       phone layout had it closed — it was never tried again: widen the window
+       and the pad appeared, unwired, taking no ink. Found in the user's own
+       broken tab: canvas still at its authored 600x520, nothing covering it,
+       no listeners. Two nets, because ResizeObserver needs a rendered frame:
+       it, for the moment the pad gets a size; and `pointerover`, which the
+       browser sends before `pointerdown` for mouse and touch alike, so even
+       the first stroke lands. Both are no-ops once the pad is wired. */
+    var padCanvas = this.root.querySelector('#ck-pad-canvas');
+    if (padCanvas) {
+      padCanvas.addEventListener('pointerover', wirePadOnce);
+      if (global.ResizeObserver) {
+        var padRO = new ResizeObserver(function () {
+          wirePadOnce();
+          if (self.padWired) padRO.disconnect();
+        });
+        padRO.observe(padCanvas);
+      }
+    }
     this.root.querySelector('.ck-pad-toggle').addEventListener('click', function () {
       var open = padBox.toggleAttribute('data-open');
       this.setAttribute('aria-expanded', open ? 'true' : 'false');
