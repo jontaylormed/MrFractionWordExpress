@@ -1,7 +1,7 @@
 # What the site is, right now
 ### The single place any brief, agent or session reads to find out what exists
 
-**Last verified 2026-08-17** by `MF.validate()` and `SWEEP.report()` against a served copy of this tree.
+**Last verified 2026-12-14** (commit `f92538e`) by `MF.validate()` and `SWEEP.report()` against a served copy of this tree **and against the live Pages site**: 37 problems, 148 materialisations, 1,764 screens, 0 validate errors, 28 expected warnings, every sweep check 0, 7 Challenge problems / 208 screens. Controls fired: a planted id error and a planted digit on the numberless screens were both caught. The build table below matches those numbers.
 
 ---
 

@@ -1,5 +1,5 @@
 # Roadmap — the next eight pieces of work
-### Written 2026-08-08 as seven. **Six of those seven are done; item 6, Challenge Mode, is planned in [`CHALLENGE-MODE.md`](CHALLENGE-MODE.md) and not yet built. Item 8 was added 2026-08-15 on the user's idea and is the only new work on the list.**
+### Written 2026-08-08 as seven. **All eight are done.** Item 6, Challenge Mode, was built 2026-08-15/16 as the Challenge Line on Crossover Island (see [`CHALLENGE-MODE.md`](CHALLENGE-MODE.md)); item 8, the estimate input, was built 2026-08-16. *(Corrected 2026-12-14: this line said Challenge Mode was unbuilt long after it shipped.)*
 
 > # 🚂 THE SITE IS LIVE
 > ## ~~The previous repository's Pages site~~ — **retired 2026-09-22.** The repository is now `jontaylormed/MrFractionWordExpress`; see `HANDOFF.md`.
@@ -7,7 +7,7 @@
 
 > `HANDOFF.md` is the state of the build. This is what is *planned*, why it is in this order, and what each piece will cost. When an item ships it moves to `REVIEW-LOG.md` as a cycle and its row here says so.
 
-**The sister site is [Mr. Fraction Factory](https://jtaylor-cloud.github.io/Mr.FractionFactory/)** — items 4 and 5 are measured against it, and it has its own section below. **Item 3 should probably not be built as described**, and §3 sets out why. Everything else is buildable in the order given.
+**The sister site is [Mr. Fraction Factory](https://jontaylormed.github.io/MrFractionFactory/)** — items 4 and 5 are measured against it, and it has its own section below. **Item 3 should probably not be built as described**, and §3 sets out why. Everything else is buildable in the order given.
 
 ---
 
@@ -53,7 +53,7 @@ Said after riding `eg-crate-bottles` and finding three things: it went **estimat
 | **5** | Artwork placed across the site | ✅ **DONE 2026-08-09** — loader, top bar, map, ticket, arrivals, report, hubs | — |
 | **5b** | Palette reconciliation | ✅ **CLOSED 2026-08-10 — both conflicts were already resolved by what got built; see §5** | 5 |
 | **3b** | **Percent Learning Hub** — a fourth hub, paged like the other three | ✅ **DONE 2026-08-10** — `percent-yard`, 8 pages | 3 |
-| **6** | Challenge Mode | **the only item left.** Announced on the map 2026-08-10 as an unhighlighted, inert "under construction" card | 2, 7, and ideally 3 |
+| **6** | Challenge Mode | ✅ **DONE 2026-08-15/16** — the Challenge Line, Crossover Island; see `CHALLENGE-MODE.md` | 2, 7, and ideally 3 |
 
 **Why Equal Groups first:** it is the last of the five schemas the site claims to teach, and until it exists the Platform Check has an answer a student can never be right about — `shape: repeat` is keyed to `groups` alone, and no problem on the site is a `groups` problem. The check currently teaches a category with no examples.
 
@@ -328,7 +328,9 @@ Correct-option position across all 28 hub taps is **11 first / 9 last against 9.
 
 ## The sister site — read this before items 4 and 5
 
-> # **Mr. Fraction Factory — https://jtaylor-cloud.github.io/Mr.FractionFactory/**
+> # **Mr. Fraction Factory — https://jontaylormed.github.io/MrFractionFactory/**
+>
+> *(Moved: the `jtaylor-cloud` copy is retired. Do not link to it.)*
 >
 > **This is the sister site.** When the user says "the sister site", "as this sister site does", or "match the sister site", this is it. The two sites share the Mr Fraction character and are meant to read as one family. It is the **standing visual and interaction reference** for this project.
 

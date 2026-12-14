@@ -6,7 +6,7 @@
 
 ## 0. The brief
 
-This site must look like it belongs to **Mr. Fraction's Factory** (`https://jtaylor-cloud.github.io/Mr.FractionFactory/`). Same author, same character, same world — a student moving between them should never wonder whether they've landed somewhere else.
+This site must look like it belongs to **Mr. Fraction's Factory** (`https://jontaylormed.github.io/MrFractionFactory/`). Same author, same character, same world — a student moving between them should never wonder whether they've landed somewhere else.
 
 The Factory is a factory. This is a **railway**. Same hand, different building.
 
